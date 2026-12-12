@@ -2,17 +2,17 @@
 
 const projects = [
     {
-      title: { en: "Photo-Edit", es: "Photo-Edit" },
+      title: { en: "Ai-Photo-Editing", es: "Ai-Photo-Editing" },
       subtitle: {
-        en: "Web application to create photo albums automatically.",
-        es: "Aplicación web para crear álbumes de fotos automáticamente.",
+        en: "Web application to create updated images from ai prompts automatically.",
+        es: "Aplicación web para crear imágenes editadas a partir de prompts ai automáticamente.",
       },
       description: {
-        en: "Developed using PHP with Laravel as a framework and JavaScript, it is responsible for automatically developing a photo album with relevant information on properties previously configured according to the agency. In addition, it gives the opportunity to manually modify one or more of the images of a selected property.",
-        es: "Desarrollada usando PHP con Laravel como framework y JavaScript, esta aplicación crea automáticamente un álbum de fotos con información relevante sobre propiedades previamente configuradas según la agencia. Además, permite modificar manualmente una o más imágenes de una propiedad seleccionada.",
+        en: "Developed using PHP with Laravel as a framework and JavaScript, it is responsible for automatically create updated photo throught ai prompts to improve the real estate pictures.",
+        es: "Desarrollado utilizando PHP con el framework Laravel y JavaScript, se encarga de generar automáticamente imágenes actualizadas mediante prompts de IA, con el fin de mejorar las fotografías de inmuebles.",
       },
-      technologies: ["Laravel 11", "JavaScript", "FabricJs", "AWS", "Dropbox"],
-      image: "./images/photo-edit.png",
+      technologies: ["Laravel 11", "JavaScript", "AWS-S3", "OpenAI-api"],
+      image: "./images/ai-photo-editing.png",
     },
     {
       title: { en: "Service-Providers", es: "Proveedores de Servicio" },
@@ -40,6 +40,19 @@ const projects = [
       technologies: ["ReactJs", "BootstrapCss", "Less", "Tokens"],
       image: "./images/servisco-calendar.png",
     },
+    /*{
+      title: { en: "Photo-Edit", es: "Photo-Edit" },
+      subtitle: {
+        en: "Web application to create photo albums automatically.",
+        es: "Aplicación web para crear álbumes de fotos automáticamente.",
+      },
+      description: {
+        en: "Developed using PHP with Laravel as a framework and JavaScript, it is responsible for automatically developing a photo album with relevant information on properties previously configured according to the agency. In addition, it gives the opportunity to manually modify one or more of the images of a selected property.",
+        es: "Desarrollada usando PHP con Laravel como framework y JavaScript, esta aplicación crea automáticamente un álbum de fotos con información relevante sobre propiedades previamente configuradas según la agencia. Además, permite modificar manualmente una o más imágenes de una propiedad seleccionada.",
+      },
+      technologies: ["Laravel 11", "JavaScript", "FabricJs", "AWS", "Dropbox"],
+      image: "./images/photo-edit.png",
+    },*/
     {
       title: { en: "Drag & Drop", es: "Arrastrar y Soltar" },
       subtitle: {
